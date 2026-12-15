@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Moonju (sobo) 👋
+# Hi, I'm MoonJoo 👋
 
 <a href="https://github.com/Dalzoo03">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=500&lines=Backend+(Spring)+Developer;iOS+Developer;AWS+Infrastructure+%26+AI+Workflows;Soongsil+Univ.+Computer+Science" alt="Typing SVG" />
