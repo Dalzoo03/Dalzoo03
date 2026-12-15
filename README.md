@@ -3,7 +3,7 @@
 # Hi, I'm Hwang MoonJoo (sobo) 👋
 
 **Computer Science student at Soongsil University** (`2022.03 ~`)  
-iOS · Backend (Spring) · AWS Infrastructure  
+Backend (Spring) · iOS · AWS Infrastructure  
 <a href="https://dalzoo03.github.io/Portfolio/">Portfolio</a> · <a href="mailto:sobo.urssu@gmail.com">sobo.urssu@gmail.com</a>
 
 </div>
@@ -36,7 +36,7 @@ iOS · Backend (Spring) · AWS Infrastructure
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dalzoo03&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=3B82F6&text_color=71717A" alt="Dalzoo03 GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dalzoo03&show_icons=true&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=3B82F6&text_color=71717A" alt="Dalzoo03 GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dalzoo03&layout=compact&theme=transparent&hide_border=true&title_color=3B82F6&text_color=71717A" alt="Dalzoo03 Top Languages" />
 </div>
 
@@ -52,5 +52,5 @@ iOS · Backend (Spring) · AWS Infrastructure
 
 - **SQLD** (SQL 개발자)
 - **UMC 11기** — Mobile Developer (`2026.09 ~`)
-- **VLA Study** — SO-ARM101 · SmolVLA (`2026.07 ~`)
+- **VLA Study (SSCC)** — SO-ARM101 · SmolVLA (`2026.07 ~`, 축제 부스 색 공 뽑기 시연)
 - **Yourssu** — iOS Developer (`2026.03 ~`)
