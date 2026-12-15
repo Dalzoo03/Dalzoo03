@@ -4,7 +4,7 @@
 
 **Computer Science student at Soongsil University** (`2022.03 ~`)  
 Backend (Spring) · iOS · AWS Infrastructure  
-<a href="https://dalzoo03.github.io/Portfolio/">Portfolio</a> · <a href="mailto:sobo.urssu@gmail.com">sobo.urssu@gmail.com</a>
+<a href="https://dalzoo03.github.io/">Portfolio</a> · <a href="mailto:sobo.urssu@gmail.com">sobo.urssu@gmail.com</a>
 
 </div>
 
