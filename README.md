@@ -3,7 +3,7 @@
 # Hi, I'm Hwang MoonJoo (sobo) 👋
 
 **Computer Science student at Soongsil University** (`2022.03 ~`)  
-Backend (Spring) · iOS · AWS Infrastructure  
+iOS · Backend (Spring) ·  AWS Infrastructure  
 <a href="https://dalzoo03.github.io/">Portfolio</a> · <a href="mailto:sobo.urssu@gmail.com">sobo.urssu@gmail.com</a>
 
 </div>
