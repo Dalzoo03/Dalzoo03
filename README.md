@@ -52,5 +52,5 @@ iOS · Backend (Spring) ·  AWS Infrastructure
 
 - **SQLD** (SQL 개발자)
 - **UMC 11기** — Mobile Developer (`2026.09 ~`)
-- **VLA Study (SSCC)** — SO-ARM101 · SmolVLA (`2026.07 ~`, 축제 부스 색 공 뽑기 시연)
+- **VLA Study (SSCC)** — SO-ARM101 · SmolVLA (`2026.07 ~`)
 - **Yourssu** — iOS Developer (`2026.03 ~`)
