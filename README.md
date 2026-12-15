@@ -1,12 +1,9 @@
 <div align="center">
 
-# Hi, I'm MoonJoo 👋
-
-<a href="https://github.com/Dalzoo03">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=500&lines=Backend+(Spring)+Developer;iOS+Developer;AWS+Infrastructure+%26+AI+Workflows;Soongsil+Univ.+Computer+Science" alt="Typing SVG" />
-</a>
+# Hi, I'm Hwang MoonJoo (sobo) 👋
 
 **Computer Science student at Soongsil University** (`2022.03 ~`)  
+Backend (Spring) · iOS · AWS Infrastructure  
 <a href="https://dalzoo03.github.io/Portfolio/">Portfolio</a> · <a href="mailto:sobo.urssu@gmail.com">sobo.urssu@gmail.com</a>
 
 </div>
