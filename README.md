@@ -45,12 +45,3 @@ iOS · Backend (Spring) ·  AWS Infrastructure
 </div>
 
 <!-- Featured Projects: 나중에 여기에 추가 -->
-
----
-
-### 📌 Activities & Certification
-
-- **SQLD** (SQL 개발자)
-- **UMC 11기** — Mobile Developer (`2026.09 ~`)
-- **VLA Study (SSCC)** — SO-ARM101 · SmolVLA (`2026.07 ~`)
-- **Yourssu** — iOS Developer (`2026.03 ~`)
